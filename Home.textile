@@ -1,4 +1,8 @@
-MIME-Version: 1.0
+<table><tr><td>type</td><td>name</td><td>tbl_name</td><td>rootpage</td><td>sql</td></tr>
+<tr><td>table</td><td>android_metadata</td><td>android_metadata</td><td>3</td><td>CREATE TABLE android_metadata (locale TEXT)</td></tr>
+<tr><td>table</td><td>stats_info</td><td>stats_info</td><td>4</td><td>CREATE TABLE stats_info ( "id"  INTEGER PRIMARY KEY AUTOINCREMENT,"extra"  TEXT,"stack"  TEXT,"description"  TEXT,"event_label"  TEXT,"event_id"  TEXT,"create_time"  INTEGER )</td></tr>
+<tr><td>table</td><td>sqlite_sequence</td><td>sqlite_sequence</td><td>5</td><td>CREATE TABLE sqlite_sequence(name,seq)</td></tr>
+</table>* <pre><code></code></pre>MIME-Version: 1.0
 Date: Sun, 14 Oct 2018 11:53:54 -0500
 Message-ID: <CAHYqg7U3XEsx4pMiexQ-6em_7AKFBzh1nNm=rQZxfUt_H6rUCg@mail.gmail.com>
 Subject: 
